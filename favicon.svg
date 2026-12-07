@@ -1,7 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <ellipse cx="50" cy="65" rx="22" ry="20" fill="#1F3A32"/>
-  <circle cx="28" cy="38" r="10" fill="#1F3A32"/>
-  <circle cx="45" cy="28" r="10" fill="#1F3A32"/>
-  <circle cx="63" cy="30" r="10" fill="#1F3A32"/>
-  <circle cx="78" cy="42" r="10" fill="#1F3A32"/>
+  <path d="M50 92
+           C32 92, 16 70, 14 48
+           L16 30
+           Q18 22, 24 27
+           L29 35
+           Q32 39, 35 33
+           L37 20
+           Q39 12, 43 20
+           L45 30
+           Q47 37, 50 30
+           L52 20
+           Q55 12, 57 20
+           L59 33
+           Q62 39, 65 35
+           L70 27
+           Q76 22, 78 30
+           L80 48
+           C78 70, 68 92, 50 92 Z"
+        fill="#1F3A32"/>
 </svg>   
