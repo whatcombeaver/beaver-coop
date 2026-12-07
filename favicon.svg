@@ -1,21 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path d="M50 92
-           C32 92, 16 70, 14 48
-           L16 30
-           Q18 22, 24 27
-           L29 35
-           Q32 39, 35 33
-           L37 20
-           Q39 12, 43 20
-           L45 30
-           Q47 37, 50 30
-           L52 20
-           Q55 12, 57 20
-           L59 33
-           Q62 39, 65 35
-           L70 27
-           Q76 22, 78 30
-           L80 48
-           C78 70, 68 92, 50 92 Z"
-        fill="#1F3A32"/>
+  <path d="M50 90 C28 90, 12 65, 14 40 Q15 25, 22 20 L30 28 Q33 32, 36 26 L38 14 Q40 8, 44 14 L46 24 Q48 30, 50 24 L52 14 Q56 8, 58 14 L60 26 Q63 32, 66 28 L74 20 Q81 25, 82 40 C84 65, 72 90, 50 90 Z"
+        fill="none" stroke="#1F3A32" stroke-width="3"/>
+  <ellipse cx="32" cy="32" rx="7" ry="9" fill="#1F3A32"/>
+  <ellipse cx="44" cy="22" rx="7" ry="9" fill="#1F3A32"/>
+  <ellipse cx="56" cy="22" rx="7" ry="9" fill="#1F3A32"/>
+  <ellipse cx="68" cy="32" rx="7" ry="9" fill="#1F3A32"/>
+  <ellipse cx="50" cy="65" rx="16" ry="14" fill="#1F3A32"/>
 </svg>   
