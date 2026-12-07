@@ -255,7 +255,6 @@
       position: relative;
       margin-top: -64px;
       min-height: 100vh;
-      min-height: 100svh;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -274,21 +273,26 @@
     .hero-slide {
       position: absolute;
       inset: 0;
-      width: 100%;
-      height: 100%;
+      background-size: cover;
+      background-position: center;
       opacity: 0;
       transition: opacity 1.4s ease-in-out;
     }
 
-    .hero-slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-
     .hero-slide.active {
       opacity: 1;
+    }
+
+    .slide-1 {
+      background-image: url('images/sf-wetland-h.jpeg');
+    }
+
+    .slide-2 {
+      background-image: url('images/fil_beaver.jpeg');
+    }
+
+    .slide-3 {
+      background-image: url('images/dam_in_pond.jpg');
     }
 
     .slide-label {
@@ -618,9 +622,10 @@
 
     @media (max-width: 768px) {
       .hero {
-    min-height: 0;
-    height: 650px;
-}
+        min-height: 0;
+        height: 650px;
+      }
+
       .section {
         padding: 56px 0;
       }
@@ -644,6 +649,18 @@
       .contact-links {
         flex-direction: column;
         gap: 10px;
+      }
+
+      .slide-1 {
+        background-image: url('images/sf-wetland-h-mobile.webp');
+      }
+
+      .slide-2 {
+        background-image: url('images/fil_beaver_mobile.webp');
+      }
+
+      .slide-3 {
+        background-image: url('images/dam_in_pond_mobile.webp');
       }
     }
   </style>
@@ -692,24 +709,12 @@
   <section class="hero">
     <div class="hero-slides">
       <div class="hero-slide slide-1 active">
-        <picture>
-          <source media="(max-width: 768px)" srcset="images/sf-wetland-h-mobile.webp">
-          <img src="images/sf-wetland-h.jpeg" alt="Forested wetland">
-        </picture>
         <span class="slide-label">Forested wetland</span>
       </div>
       <div class="hero-slide slide-2">
-        <picture>
-          <source media="(max-width: 768px)" srcset="images/fil_beaver_mobile.webp">
-          <img src="images/fil_beaver.jpeg" alt="Beaver in forested stream">
-        </picture>
         <span class="slide-label">Photo credit: Filip Tkaczyk</span>
       </div>
       <div class="hero-slide slide-3">
-        <picture>
-          <source media="(max-width: 768px)" srcset="images/dam_in_pond_mobile.webp">
-          <img src="images/dam_in_pond.jpg" alt="Beaver pond">
-        </picture>
         <span class="slide-label">Beaver pond</span>
       </div>
     </div>
