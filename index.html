@@ -274,35 +274,27 @@
     .hero-slide {
       position: absolute;
       inset: 0;
-      background-size: cover;
-      background-position: center;
+      width: 100%;
+      height: 100%;
       opacity: 0;
       transition: opacity 1.4s ease-in-out;
-      display: flex;
-      align-items: flex-end;
-      justify-content: flex-end;
-      padding: 16px 24px;
-      transform: translateZ(0)
+    }
+
+    .hero-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
     }
 
     .hero-slide.active {
       opacity: 1;
     }
 
-    .slide-1 {
-      background-image: url('images/sf-wetland-h.jpeg');
-    }
-
-    .slide-2 {
-      background-image: url('images/fil_beaver.jpeg');
-    }
-
-    .slide-3 {
-      background-image: url('images/dam_in_pond.jpg');
-    }
-
     .slide-label {
-      position: relative;
+      position: absolute;
+      bottom: 16px;
+      right: 24px;
       z-index: 3;
       font-size: 12px;
       color: rgba(255, 255, 255, 0.65);
@@ -325,15 +317,6 @@
       position: relative;
       z-index: 2;
       max-width: 820px;
-    }
-
-    .hero-eyebrow {
-      font-size: 13px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--river-stone);
-      margin-bottom: 16px;
     }
 
     .hero h1 {
@@ -459,55 +442,6 @@
       margin-bottom: 0;
     }
 
-    .process-list {
-      margin-top: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-
-    .process-item {
-      display: flex;
-      gap: 16px;
-      align-items: flex-start;
-    }
-
-    .step-number {
-      flex-shrink: 0;
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background-color: var(--river-teal);
-      color: var(--white);
-      font-family: var(--font-heading);
-      font-weight: 700;
-      font-size: 15px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 2px;
-    }
-
-    .photo-placeholder {
-      width: 100%;
-      background-color: #DCD9CE;
-      border: 2px dashed #A9A598;
-      border-radius: 12px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-      color: #5A584F;
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    .split-photo .photo-placeholder {
-      aspect-ratio: 4 / 5;
-    }
-
     /* =========================================
        WATERSHED HEALTH (2x2 GRID + BANNER)
        ========================================= */
@@ -521,10 +455,6 @@
       margin-top: 40px;
     }
 
-    .panoramic-photo .photo-placeholder {
-      height: 360px;
-    }
-
     /* =========================================
        ABOUT US (REVERSE SPLIT)
        ========================================= */
@@ -533,10 +463,6 @@
       grid-template-columns: 1fr 1.4fr;
       gap: 48px;
       align-items: center;
-    }
-
-    .about-photo .photo-placeholder {
-      aspect-ratio: 1 / 1;
     }
 
     .about-content h2 {
@@ -584,11 +510,6 @@
 
     .contact-divider {
       color: rgba(247, 246, 242, 0.35);
-    }
-
-    .service-area {
-      font-size: 16px;
-      color: var(--river-stone);
     }
 
     .footer-bottom {
@@ -693,14 +614,6 @@
         grid-template-columns: 1fr;
         gap: 32px;
       }
-
-      .split-photo .photo-placeholder {
-        aspect-ratio: 16 / 10;
-      }
-
-      .about-photo .photo-placeholder {
-        aspect-ratio: 4 / 3;
-      }
     }
 
     @media (max-width: 768px) {
@@ -720,10 +633,6 @@
         grid-template-columns: 1fr;
       }
 
-      .panoramic-photo .photo-placeholder {
-        height: 240px;
-      }
-
       .contact-divider {
         display: none;
       }
@@ -731,18 +640,6 @@
       .contact-links {
         flex-direction: column;
         gap: 10px;
-      }
-
-      .slide-1 {
-        background-image: url('images/sf-wetland-h-mobile.webp');
-      }
-
-      .slide-2 {
-        background-image: url('images/fil_beaver_mobile.webp');
-      }
-
-      .slide-3 {
-        background-image: url('images/dam_in_pond_mobile.webp');
       }
     }
   </style>
@@ -787,23 +684,34 @@
     </nav>
   </header>
 
-  <!-- HERO BANNER SLIDESHOW (Beavers -> Salmon -> Forest) -->
+  <!-- HERO BANNER SLIDESHOW -->
   <section class="hero">
     <div class="hero-slides">
       <div class="hero-slide slide-1 active">
+        <picture>
+          <source media="(max-width: 768px)" srcset="images/sf-wetland-h-mobile.webp">
+          <img src="images/sf-wetland-h.jpeg" alt="Forested wetland">
+        </picture>
         <span class="slide-label">Forested wetland</span>
       </div>
       <div class="hero-slide slide-2">
+        <picture>
+          <source media="(max-width: 768px)" srcset="images/fil_beaver_mobile.webp">
+          <img src="images/fil_beaver.jpeg" alt="Beaver in forested stream">
+        </picture>
         <span class="slide-label">Photo credit: Filip Tkaczyk</span>
       </div>
       <div class="hero-slide slide-3">
+        <picture>
+          <source media="(max-width: 768px)" srcset="images/dam_in_pond_mobile.webp">
+          <img src="images/dam_in_pond.jpg" alt="Beaver pond">
+        </picture>
         <span class="slide-label">Beaver pond</span>
       </div>
     </div>
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
-      <div class="hero-eyebrow"></div>
       <h1>Beaver Coexistence in the Nooksack Watershed</h1>
       <p>Beavers are what a healthy watershed looks like. We help Whatcom County neighbors keep them on the landscape through coexistence tools, relocation, and education.</p>
       <div class="hero-buttons">
